@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "TaskIdareEtme": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
